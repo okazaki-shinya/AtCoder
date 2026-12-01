@@ -35,7 +35,7 @@ if ([string]::IsNullOrEmpty($Contest) -or $null -eq $Specs -or $Specs.Count -eq 
 }
 
 # --- Contest name check -------------------------------------------------------
-if ($Contest -notmatch '^(abc|arc|agc|ahc)[0-9]{3}$') {
+if ($Contest -notmatch '^(abc|arc|agc|ahc|awc)[0-9]{3}$') {
     Write-Host "Error: invalid contest name: '$Contest'" -ForegroundColor Red
     Write-Host "Expected format: abc487 / arc123 / agc070 (lowercase prefix + 3 digits)."
     exit 1

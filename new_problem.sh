@@ -26,7 +26,7 @@ contest="$1"
 shift
 
 # --- Contest name check -------------------------------------------------------
-if ! [[ "$contest" =~ ^(abc|arc|agc|ahc)[0-9]{3}$ ]]; then
+if ! [[ "$contest" =~ ^(abc|arc|agc|ahc|awc)[0-9]{3}$ ]]; then
     echo "Error: invalid contest name: '$contest'" >&2
     echo "Expected format: abc487 / arc123 / agc070 (lowercase prefix + 3 digits)." >&2
     exit 1
