@@ -8,6 +8,13 @@ AtCoder（主に ABC）で解いたコードの保管庫です。
 - `abcXXX/` — コンテストごとのフォルダ
   - `A.cpp`, `B.cpp`, ... — 問題ごとのコード
   - `README.md` — 結果と、解説を読んで学んだ点のメモ
+- `daily-training/` — Daily Training の日付ログ（形式はフォルダ内の README 参照）
+
+## 整理のルール
+
+- コードは常に出題元コンテストのフォルダに置く（例：ABC 200 の D 問題は `abc200/D.cpp`）。
+- AtCoder Problems で解いた過去問も同じフォルダに入れる。本番で解いたか練習で解いたかは、フォルダの `README.md` に1行メモする。
+- Daily Training のコードも出題元のフォルダへ。`daily-training/` には日付ごとのログだけを置き、コードを二重に持たない。
 
 ## 使い方
 
