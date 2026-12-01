@@ -22,6 +22,13 @@ AtCoder（主に ABC）で解いたコードの保管庫です。
 2. 終了後にコードをフォルダへ置き、メモを書く
 3. **Commit**（例: `ABC 487: 4 solves`）して **Push**
 
+フォルダとファイルの作成には `new_problem.sh` が使えます（Git Bash / MSYS2 ターミナルで実行）。
+
+```bash
+./new_problem.sh abc487 a..e   # abc487/ フォルダと A.cpp〜E.cpp を作成
+./new_problem.sh abc487 f      # 不足分だけ追加（既存ファイルは上書きしません）
+```
+
 ※ コードの公開はコンテスト終了後に行います。
 
 ## 結果
