@@ -40,4 +40,7 @@ Git Bash / MSYS2 では `bash new_problem.sh abc487 a..e` でも同じことが�
 | Contest | Solved | Performance | Rating |
 |---|---|---|---|
 | ABC 485 | 5 (A–E) | 1372 | 990 → 1035 |
-| ABC 486 | 4 (A–D) | — | 1035 → 1035 |
+| ABC 486 | 4 (A–D) | 1041 | 1035 → 1035 |
+| AWC 211 | 4 (A–D) | — | — |
+| AWC 214 | 5 (A–E) | — | — |
+| ABC 487（Unrated） | — | — | 1035 → 1035 |
