@@ -44,3 +44,4 @@ Git Bash / MSYS2 では `bash new_problem.sh abc487 a..e` でも同じことが�
 | AWC 211 | 4 (A–D) | — | — |
 | AWC 214 | 5 (A–E) | — | — |
 | ABC 487（Unrated） | — | — | 1035 → 1035 |
+| ABC 488 | 3 (A–C) | 984 | 1035 → 1030 |
